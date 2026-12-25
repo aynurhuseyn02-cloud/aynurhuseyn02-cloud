@@ -10,3 +10,7 @@ I am not a software engineer. I research what people need, then design and build
 - **Languages:** Azerbaijani, English, Turkish, Russian
 
 [LinkedIn](https://www.linkedin.com/in/aynur-huseynzade) · [Behance](https://www.behance.net/aynurhuseynzade1)
+
+## Azərbaycanca
+
+Əvvəl insanı anlayıram, sonra yaradıram. Proqramçı deyiləm: insanlara nə lazım olduğunu araşdırıram, sonra süni intellektlə klikləyib sınamaq mümkün olan prototiplər hazırlayıram. Hazırda Bakıda, Handbir startapında marketinq və böyümə ilə məşğulam.
