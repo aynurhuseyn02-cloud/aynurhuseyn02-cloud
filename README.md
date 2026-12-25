@@ -9,7 +9,7 @@ I am not a software engineer. I research what people need, then design and build
 - **Studied:** Master's in Education Management, Vytautas Magnus University, Lithuania
 - **Languages:** Azerbaijani, English, Turkish, Russian
 
-[LinkedIn](https://www.linkedin.com/in/aynur-huseynzade) · [Behance](https://www.behance.net/aynurhuseynzade1)
+[Portfolio](https://aynurhuseyn02-cloud.github.io/) · [LinkedIn](https://www.linkedin.com/in/aynur-huseynzade) · [Behance](https://www.behance.net/aynurhuseynzade1)
 
 ## Azərbaycanca
 
